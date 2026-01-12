@@ -1,0 +1,13 @@
+[project]
+name = "databricks-gen-ai-ml"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "ipykernel>=7.1.0",
+    "matplotlib>=3.10.8",
+    "pandas>=2.3.3",
+    "pyspark>=4.1.1",
+    "scikit-learn>=1.8.0",
+]
