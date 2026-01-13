@@ -5,9 +5,16 @@ description = "Add your description here"
 readme = "README.md"
 requires-python = ">=3.13"
 dependencies = [
+    "altair>=5.0.0",
+    "datasets>=2.0.0",
     "ipykernel>=7.1.0",
+    "marimo>=0.13.0",
     "matplotlib>=3.10.8",
+    "numpy>=2.0.0",
     "pandas>=2.3.3",
+    "polars>=1.0.0",
     "pyspark>=4.1.1",
     "scikit-learn>=1.8.0",
+    "scipy>=1.12.0",
+    "xgboost>=2.0.0",
 ]
